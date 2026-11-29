@@ -35,6 +35,10 @@ medcezir.m3u8
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
 leyla-ile-mecnun.m3u8
+#EXTINF:-1,Yasak Elma
+yasak-elma.m3u8
+#EXTINF:-1,Sihirli Annem
+sihirli-annem.m3u8
 #EXTINF:-1,Söz
 soz.m3u8
 #EXTINF:-1,Yedi Numara
@@ -47,6 +51,8 @@ avrupa-yakasi.m3u8
 ask-yeniden.m3u8
 #EXTINF:-1,Behzat Ç
 behzat-c.m3u8
+#EXTINF:-1,Fatmagül'ün Suçu Ne?
+fatmagulun-sucu-ne.m3u8
 #EXTINF:-1,Alemin Kıralı
 alemin-kirali.m3u8
 #EXTINF:-1,Savaşçı
@@ -67,12 +73,16 @@ selena.m3u8
 yesil-deniz.m3u8
 #EXTINF:-1,Adanalı
 adanali.m3u8
+#EXTINF:-1,Yalan Dünya
+yalan-dunya.m3u8
 #EXTINF:-1,Yargı
 yargi.m3u8
 #EXTINF:-1,Kardeşlerim
 kardeslerim.m3u8
 #EXTINF:-1,İnadına Aşk
 inadina-ask.m3u8
+#EXTINF:-1,Çocuklar Duymasın
+cocuklar-duymasin.m3u8
 #EXTINF:-1,Yüksek Sosyete
 yuksek-sosyete.m3u8
 #EXTINF:-1,Şevkat Yerimdar
@@ -91,6 +101,8 @@ kiralik-ask.m3u8
 guldur-guldur.m3u8
 #EXTINF:-1,Tolgshow
 tolgshow.m3u8
+#EXTINF:-1,Kızılcık Şerbeti
+kizilcil-serbeti.m3u8
 #EXTINF:-1,Sıfır Bir
 sifirbir.m3u8
 #EXTINF:-1,Kanal D Arşiv
@@ -109,6 +121,8 @@ zenginkiz.m3u8
 naturetime.m3u8
 #EXTINF:-1,Nature Time Türkçe 2
 naturetime2.m3u8
+#EXTINF:-1,1 Kadın 1 Erkek
+1kadin1erkek.m3u8
 #EXTINF:-1,Hz. Yusuf
 hz-yusuf.m3u8
 #EXTINF:-1,Gönül Dağı
