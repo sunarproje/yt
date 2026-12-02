@@ -19,8 +19,12 @@ muhtesem-yuzyil.m3u8
 yaprak-dokumu.m3u8
 #EXTINF:-1,Kardeş Payı
 kardes-payi.m3u8
+#EXTINF:-1,Kurtlar Vadisi Pusu
+kurtlar-vadisi-pusu.m3u8
 #EXTINF:-1,Çukur
 cukur.m3u8
+#EXTINF:-1,Eşkıya Dünyaya Hükümdar Olmaz
+eskiya-dunyaya-hukumdar-olmaz.m3u8
 #EXTINF:-1,Emret Komutanım
 emret-komutanim.m3u8
 #EXTINF:-1,Aşk-ı Memnu
@@ -31,6 +35,8 @@ medcezir.m3u8
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
 leyla-ile-mecnun.m3u8
+#EXTINF:-1,Sihirli Annem
+sihirli-annem.m3u8
 #EXTINF:-1,Söz
 soz.m3u8
 #EXTINF:-1,Yedi Numara
@@ -81,14 +87,14 @@ cocuklar-duymasin.m3u8
 yuksek-sosyete.m3u8
 #EXTINF:-1,Şevkat Yerimdar
 sevkat-yerimdar.m3u8
-#EXTINF:-1,Sokağın Çocukları
-sokagin-cocuklari.m3u8
 #EXTINF:-1,Aile
 aile.m3u8
 #EXTINF:-1,KRT TV
 krt.m3u8
 #EXTINF:-1,Cennet Mahallesi
 cennet-mahallesi.m3u8
+#EXTINF:-1,Kiralık Aşk
+kiralik-ask.m3u8
 #EXTINF:-1,Güldür Güldür
 guldur-guldur.m3u8
 #EXTINF:-1,Tolgshow
