@@ -33,6 +33,8 @@ medcezir.m3u8
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
 leyla-ile-mecnun.m3u8
+#EXTINF:-1,Yeraltı
+yeralti.m3u8
 #EXTINF:-1,Sihirli Annem
 sihirli-annem.m3u8
 #EXTINF:-1,Söz
@@ -93,6 +95,8 @@ krt.m3u8
 cennet-mahallesi.m3u8
 #EXTINF:-1,Güldür Güldür
 guldur-guldur.m3u8
+#EXTINF:-1,Doktorlar
+doktorlar.m3u8
 #EXTINF:-1,Tolgshow
 tolgshow.m3u8
 #EXTINF:-1,Kızılcık Şerbeti
