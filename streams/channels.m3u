@@ -21,6 +21,8 @@ yaban-hayat.m3u8
 muhtesem-yuzyil.m3u8
 #EXTINF:-1,Yaprak Dökümü
 yaprak-dokumu.m3u8
+#EXTINF:-1,Kuzey Güney
+kuzey-guney.m3u8
 #EXTINF:-1,Kardeş Payı
 kardes-payi.m3u8
 #EXTINF:-1,Kurtlar Vadisi Pusu
@@ -41,6 +43,8 @@ bizimkiler.m3u8
 leyla-ile-mecnun.m3u8
 #EXTINF:-1,Sihirli Annem
 sihirli-annem.m3u8
+#EXTINF:-1,Seksenler
+seksenler.m3u8
 #EXTINF:-1,Söz
 soz.m3u8
 #EXTINF:-1,Yedi Numara
@@ -85,6 +89,8 @@ yargi.m3u8
 kardeslerim.m3u8
 #EXTINF:-1,İnadına Aşk
 inadina-ask.m3u8
+#EXTINF:-1,Çocuklar Duymasın
+cocuklar-duymasin.m3u8
 #EXTINF:-1,Yüksek Sosyete
 yuksek-sosyete.m3u8
 #EXTINF:-1,Şevkat Yerimdar
@@ -93,6 +99,8 @@ sevkat-yerimdar.m3u8
 sokagin-cocuklari.m3u8
 #EXTINF:-1,Aile
 aile.m3u8
+#EXTINF:-1,KRT TV
+krt.m3u8
 #EXTINF:-1,Cennet Mahallesi
 cennet-mahallesi.m3u8
 #EXTINF:-1,Güldür Güldür
@@ -121,6 +129,8 @@ naturetime.m3u8
 naturetime2.m3u8
 #EXTINF:-1,1 Kadın 1 Erkek
 1kadin1erkek.m3u8
+#EXTINF:-1,Hz. Yusuf
+hz-yusuf.m3u8
 #EXTINF:-1,Gönül Dağı
 gonuldagi.m3u8
 #EXTINF:-1,Yarıştayız
