@@ -91,8 +91,6 @@ cocuklar-duymasin.m3u8
 yuksek-sosyete.m3u8
 #EXTINF:-1,Şevkat Yerimdar
 sevkat-yerimdar.m3u8
-#EXTINF:-1,Sokağın Çocukları
-sokagin-cocuklari.m3u8
 #EXTINF:-1,Aile
 aile.m3u8
 #EXTINF:-1,KRT TV
@@ -127,6 +125,8 @@ naturetime2.m3u8
 1kadin1erkek.m3u8
 #EXTINF:-1,Hz. Yusuf
 hz-yusuf.m3u8
+#EXTINF:-1,Gönül Dağı
+gonuldagi.m3u8
 #EXTINF:-1,Yarıştayız
 yaristayiz.m3u8
 #EXTINF:-1,Yarıştayız 2
