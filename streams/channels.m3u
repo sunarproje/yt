@@ -43,6 +43,8 @@ bizimkiler.m3u8
 leyla-ile-mecnun.m3u8
 #EXTINF:-1,Sihirli Annem
 sihirli-annem.m3u8
+#EXTINF:-1,Seksenler
+seksenler.m3u8
 #EXTINF:-1,Söz
 soz.m3u8
 #EXTINF:-1,Yedi Numara
@@ -73,8 +75,6 @@ sakarya-firat.m3u8
 bir-zamanlar-cukurova.m3u8
 #EXTINF:-1,Selena
 selena.m3u8
-#EXTINF:-1,Yeşil Deniz
-yesil-deniz.m3u8
 #EXTINF:-1,Adanalı
 adanali.m3u8
 #EXTINF:-1,Yalan Dünya
@@ -127,8 +127,6 @@ naturetime2.m3u8
 1kadin1erkek.m3u8
 #EXTINF:-1,Hz. Yusuf
 hz-yusuf.m3u8
-#EXTINF:-1,Gönül Dağı
-gonuldagi.m3u8
 #EXTINF:-1,Yarıştayız
 yaristayiz.m3u8
 #EXTINF:-1,Yarıştayız 2
