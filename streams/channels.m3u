@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1,Akit TV
-akit.m3u8
 #EXTINF:-1,SZC TV
 szc.m3u8
 #EXTINF:-1,Ezel
@@ -29,8 +27,6 @@ kardes-payi.m3u8
 kurtlar-vadisi-pusu.m3u8
 #EXTINF:-1,Çukur
 cukur.m3u8
-#EXTINF:-1,Eşkıya Dünyaya Hükümdar Olmaz
-eskiya-dunyaya-hukumdar-olmaz.m3u8
 #EXTINF:-1,Emret Komutanım
 emret-komutanim.m3u8
 #EXTINF:-1,Aşk-ı Memnu
@@ -105,6 +101,8 @@ guldur-guldur.m3u8
 tolgshow.m3u8
 #EXTINF:-1,Kızılcık Şerbeti
 kizilcil-serbeti.m3u8
+#EXTINF:-1,Sıfır Bir
+sifirbir.m3u8
 #EXTINF:-1,Kanal D Arşiv
 kanald-arsiv.m3u8
 #EXTINF:-1,Şaban Tv
