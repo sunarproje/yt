@@ -61,10 +61,10 @@ alemin-kirali.m3u8
 savasci.m3u8
 #EXTINF:-1,Çiçek Taksi
 cicek-taksi.m3u8
+#EXTINF:-1,ÇGH 2
+cgh-2.m3u8
 #EXTINF:-1,Taşacak Bu Deniz
 tasacak-bu-deniz.m3u8
-#EXTINF:-1,Türk Malı
-turk-mali.m3u8
 #EXTINF:-1,Sakarya Fırat
 sakarya-firat.m3u8
 #EXTINF:-1,Bir Zamanlar Çukurova
@@ -79,24 +79,14 @@ yalan-dunya.m3u8
 yargi.m3u8
 #EXTINF:-1,Kardeşlerim
 kardeslerim.m3u8
-#EXTINF:-1,İnadına Aşk
-inadina-ask.m3u8
-#EXTINF:-1,Yüksek Sosyete
-yuksek-sosyete.m3u8
-#EXTINF:-1,Şevkat Yerimdar
-sevkat-yerimdar.m3u8
 #EXTINF:-1,Sokağın Çocukları
 sokagin-cocuklari.m3u8
-#EXTINF:-1,Aile
-aile.m3u8
 #EXTINF:-1,KRT TV
 krt.m3u8
 #EXTINF:-1,Cennet Mahallesi
 cennet-mahallesi.m3u8
 #EXTINF:-1,Güldür Güldür
 guldur-guldur.m3u8
-#EXTINF:-1,Tolgshow
-tolgshow.m3u8
 #EXTINF:-1,Kızılcık Şerbeti
 kizilcil-serbeti.m3u8
 #EXTINF:-1,Sıfır Bir
