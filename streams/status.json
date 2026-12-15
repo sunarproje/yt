@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T08:52:35.975Z",
+  "checkedAt": "2026-12-15T10:52:34.389Z",
   "results": [
     {
       "id": "akit",
@@ -11,13 +11,13 @@
       "id": "szc",
       "name": "SZC TV",
       "ok": true,
-      "expiresAt": "2026-12-15T14:47:56.000Z"
+      "expiresAt": "2026-12-15T16:47:54.000Z"
     },
     {
       "id": "ezel",
       "name": "Ezel",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:48:00.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Çözücü başarısız oldu; bilinen bir hata sınıfıyla eşleşmedi."
     },
     {
       "id": "kanal5",
@@ -29,73 +29,73 @@
       "id": "cnn-turk",
       "name": "CNN Türk",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:07.000Z"
+      "expiresAt": "2026-12-15T16:48:03.000Z"
     },
     {
       "id": "beinsports-haber",
       "name": "beIN Sports Haber",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:11.000Z"
+      "expiresAt": "2026-12-15T16:48:07.000Z"
     },
     {
       "id": "kozatv",
       "name": "Koza Tv",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:15.000Z"
+      "expiresAt": "2026-12-15T16:48:11.000Z"
     },
     {
       "id": "tgrt-belg",
       "name": "TGRT Belgesel",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:19.000Z"
+      "expiresAt": "2026-12-15T16:48:15.000Z"
     },
     {
       "id": "hayvan",
       "name": "Hayvanlar Alemi",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:23.000Z"
+      "expiresAt": "2026-12-15T16:48:21.000Z"
     },
     {
       "id": "yaban-hayat",
       "name": "Yaban Hayatı",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:27.000Z"
+      "expiresAt": "2026-12-15T16:48:25.000Z"
     },
     {
       "id": "muhtesem-yuzyil",
       "name": "Muhteşem Yüzyıl",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:33.000Z"
+      "expiresAt": "2026-12-15T16:48:37.000Z"
     },
     {
       "id": "yaprak-dokumu",
       "name": "Yaprak Dökümü",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:37.000Z"
+      "expiresAt": "2026-12-15T16:48:40.000Z"
     },
     {
       "id": "kuzey-guney",
       "name": "Kuzey Güney",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:41.000Z"
+      "expiresAt": "2026-12-15T16:48:44.000Z"
     },
     {
       "id": "kardes-payi",
       "name": "Kardeş Payı",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:48:45.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Çözücü başarısız oldu; bilinen bir hata sınıfıyla eşleşmedi."
     },
     {
       "id": "kurtlar-vadisi-pusu",
       "name": "Kurtlar Vadisi Pusu",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:48:48.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Çözücü başarısız oldu; bilinen bir hata sınıfıyla eşleşmedi."
     },
     {
       "id": "cukur",
       "name": "Çukur",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:52.000Z"
+      "expiresAt": "2026-12-15T16:48:53.000Z"
     },
     {
       "id": "eskiya-dunyaya-hukumdar-olmaz",
@@ -107,7 +107,7 @@
       "id": "emret-komutanim",
       "name": "Emret Komutanım",
       "ok": true,
-      "expiresAt": "2026-12-15T14:48:59.000Z"
+      "expiresAt": "2026-12-15T16:48:59.000Z"
     },
     {
       "id": "yesilcam",
@@ -119,25 +119,25 @@
       "id": "aski-memnu",
       "name": "Aşk-ı Memnu",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:05.000Z"
+      "expiresAt": "2026-12-15T16:49:07.000Z"
     },
     {
       "id": "medcezir",
       "name": "Medcezir",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:49:10.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Çözücü başarısız oldu; bilinen bir hata sınıfıyla eşleşmedi."
     },
     {
       "id": "bizimkiler",
       "name": "Bizimkiler",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:13.000Z"
+      "expiresAt": "2026-12-15T16:49:13.000Z"
     },
     {
       "id": "leyla-ile-mecnun",
       "name": "Leyla ile Mecnun",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:17.000Z"
+      "expiresAt": "2026-12-15T16:49:17.000Z"
     },
     {
       "id": "yasak-elma",
@@ -155,85 +155,85 @@
       "id": "sihirli-annem",
       "name": "Sihirli Annem",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:25.000Z"
+      "expiresAt": "2026-12-15T16:49:25.000Z"
     },
     {
       "id": "seksenler",
       "name": "Seksenler",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:29.000Z"
+      "expiresAt": "2026-12-15T16:49:29.000Z"
     },
     {
       "id": "soz",
       "name": "Söz",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:33.000Z"
+      "expiresAt": "2026-12-15T16:49:33.000Z"
     },
     {
       "id": "yedi-numara",
       "name": "Yedi Numara",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:37.000Z"
+      "expiresAt": "2026-12-15T16:49:37.000Z"
     },
     {
       "id": "alti-ustu-istanbul",
       "name": "Altı Üstü İstanbul",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:41.000Z"
+      "expiresAt": "2026-12-15T16:49:41.000Z"
     },
     {
       "id": "avrupa-yakasi",
       "name": "Avrupa Yakası",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:44.000Z"
+      "expiresAt": "2026-12-15T16:49:45.000Z"
     },
     {
       "id": "ask-yeniden",
       "name": "Aşk Yeniden",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:49:48.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Çözücü başarısız oldu; bilinen bir hata sınıfıyla eşleşmedi."
     },
     {
       "id": "behzat-c",
       "name": "Behzat Ç",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:49:52.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Yayın için hesap erişimi gerekiyor."
     },
     {
       "id": "fatmagulun-sucu-ne",
       "name": "Fatmagül'ün Suçu Ne?",
       "ok": true,
-      "expiresAt": "2026-12-15T14:49:56.000Z"
+      "expiresAt": "2026-12-15T16:49:53.000Z"
     },
     {
       "id": "alemin-kirali",
       "name": "Alemin Kıralı",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:00.000Z"
+      "expiresAt": "2026-12-15T16:49:57.000Z"
     },
     {
       "id": "savasci",
       "name": "Savaşçı",
-      "ok": true,
-      "expiresAt": "2026-12-15T14:50:04.000Z"
+      "ok": false,
+      "reason": "YouTube çözümleme: Çözücü başarısız oldu; bilinen bir hata sınıfıyla eşleşmedi."
     },
     {
       "id": "cicek-taksi",
       "name": "Çiçek Taksi",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:08.000Z"
+      "expiresAt": "2026-12-15T16:50:03.000Z"
     },
     {
       "id": "cgh-2",
       "name": "ÇGH 2",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:11.000Z"
+      "expiresAt": "2026-12-15T16:50:07.000Z"
     },
     {
       "id": "tasacak-bu-deniz",
       "name": "Taşacak Bu Deniz",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:15.000Z"
+      "expiresAt": "2026-12-15T16:50:12.000Z"
     },
     {
       "id": "turk-mali",
@@ -245,19 +245,19 @@
       "id": "sakarya-firat",
       "name": "Sakarya Fırat",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:21.000Z"
+      "expiresAt": "2026-12-15T16:50:17.000Z"
     },
     {
       "id": "bir-zamanlar-cukurova",
       "name": "Bir Zamanlar Çukurova",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:25.000Z"
+      "expiresAt": "2026-12-15T16:50:21.000Z"
     },
     {
       "id": "selena",
       "name": "Selena",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:28.000Z"
+      "expiresAt": "2026-12-15T16:50:24.000Z"
     },
     {
       "id": "bir-gece-masali",
@@ -275,25 +275,25 @@
       "id": "adanali",
       "name": "Adanalı",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:37.000Z"
+      "expiresAt": "2026-12-15T16:50:34.000Z"
     },
     {
       "id": "yalan-dunya",
       "name": "Yalan Dünya",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:41.000Z"
+      "expiresAt": "2026-12-15T16:50:38.000Z"
     },
     {
       "id": "yargi",
       "name": "Yargı",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:46.000Z"
+      "expiresAt": "2026-12-15T16:50:43.000Z"
     },
     {
       "id": "kardeslerim",
       "name": "Kardeşlerim",
       "ok": true,
-      "expiresAt": "2026-12-15T14:50:50.000Z"
+      "expiresAt": "2026-12-15T16:50:46.000Z"
     },
     {
       "id": "inadina-ask",
@@ -341,7 +341,7 @@
       "id": "sokagin-cocuklari",
       "name": "Sokağın Çocukları",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:11.000Z"
+      "expiresAt": "2026-12-15T16:51:06.000Z"
     },
     {
       "id": "aile",
@@ -353,13 +353,13 @@
       "id": "krt",
       "name": "KRT TV",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:18.000Z"
+      "expiresAt": "2026-12-15T16:51:13.000Z"
     },
     {
       "id": "cennet-mahallesi",
       "name": "Cennet Mahallesi",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:21.000Z"
+      "expiresAt": "2026-12-15T16:51:16.000Z"
     },
     {
       "id": "kiralik-ask",
@@ -371,7 +371,7 @@
       "id": "guldur-guldur",
       "name": "Güldür Güldür",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:28.000Z"
+      "expiresAt": "2026-12-15T16:51:23.000Z"
     },
     {
       "id": "doktorlar",
@@ -389,61 +389,61 @@
       "id": "kizilcil-serbeti",
       "name": "Kızılcık Şerbeti",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:36.000Z"
+      "expiresAt": "2026-12-15T16:51:32.000Z"
     },
     {
       "id": "sifirbir",
       "name": "Sıfır Bir",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:41.000Z"
+      "expiresAt": "2026-12-15T16:51:36.000Z"
     },
     {
       "id": "kanald-arsiv",
       "name": "Kanal D Arşiv",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:45.000Z"
+      "expiresAt": "2026-12-15T16:51:40.000Z"
     },
     {
       "id": "sabantv",
       "name": "Şaban Tv",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:49.000Z"
+      "expiresAt": "2026-12-15T16:51:44.000Z"
     },
     {
       "id": "sabantv2",
       "name": "Şaban Tv 2",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:53.000Z"
+      "expiresAt": "2026-12-15T16:51:51.000Z"
     },
     {
       "id": "arzufilm",
       "name": "Arzu Film",
       "ok": true,
-      "expiresAt": "2026-12-15T14:51:57.000Z"
+      "expiresAt": "2026-12-15T16:51:55.000Z"
     },
     {
       "id": "gulsahfilm",
       "name": "Gülşah Film",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:01.000Z"
+      "expiresAt": "2026-12-15T16:51:59.000Z"
     },
     {
       "id": "zenginkiz",
       "name": "Zengin Kız Fakir Oğlan",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:05.000Z"
+      "expiresAt": "2026-12-15T16:52:03.000Z"
     },
     {
       "id": "naturetime",
       "name": "Nature Time Türkçe",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:09.000Z"
+      "expiresAt": "2026-12-15T16:52:07.000Z"
     },
     {
       "id": "naturetime2",
       "name": "Nature Time Türkçe 2",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:13.000Z"
+      "expiresAt": "2026-12-15T16:52:11.000Z"
     },
     {
       "id": "1kadin1erkek",
@@ -455,25 +455,25 @@
       "id": "hz-yusuf",
       "name": "Hz. Yusuf",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:20.000Z"
+      "expiresAt": "2026-12-15T16:52:19.000Z"
     },
     {
       "id": "gonuldagi",
       "name": "Gönül Dağı",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:25.000Z"
+      "expiresAt": "2026-12-15T16:52:23.000Z"
     },
     {
       "id": "yaristayiz",
       "name": "Yarıştayız",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:29.000Z"
+      "expiresAt": "2026-12-15T16:52:28.000Z"
     },
     {
       "id": "yaristayiz2",
       "name": "Yarıştayız 2",
       "ok": true,
-      "expiresAt": "2026-12-15T14:52:33.000Z"
+      "expiresAt": "2026-12-15T16:52:32.000Z"
     }
   ]
 }
