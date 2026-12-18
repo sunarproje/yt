@@ -15,6 +15,8 @@ tgrt-belg.m3u8
 hayvan.m3u8
 #EXTINF:-1,Yaban Hayatı
 yaban-hayat.m3u8
+#EXTINF:-1,Muhteşem Yüzyıl
+muhtesem-yuzyil.m3u8
 #EXTINF:-1,Yaprak Dökümü
 yaprak-dokumu.m3u8
 #EXTINF:-1,Kuzey Güney
@@ -35,6 +37,8 @@ medcezir.m3u8
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
 leyla-ile-mecnun.m3u8
+#EXTINF:-1,Yasak Elma
+yasak-elma.m3u8
 #EXTINF:-1,Yeraltı
 yeralti.m3u8
 #EXTINF:-1,Sihirli Annem
@@ -107,8 +111,6 @@ arzufilm.m3u8
 gulsahfilm.m3u8
 #EXTINF:-1,Zengin Kız Fakir Oğlan
 zenginkiz.m3u8
-#EXTINF:-1,Nature Time Türkçe
-naturetime.m3u8
 #EXTINF:-1,Nature Time Türkçe 2
 naturetime2.m3u8
 #EXTINF:-1,Hz. Yusuf
