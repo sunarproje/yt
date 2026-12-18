@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1,SZC TV
 szc.m3u8
-#EXTINF:-1,Kanal 5
-kanal5.m3u8
-#EXTINF:-1,CNN Türk
-cnn-turk.m3u8
 #EXTINF:-1,beIN Sports Haber
 beinsports-haber.m3u8
 #EXTINF:-1,Koza Tv
@@ -15,16 +11,12 @@ tgrt-belg.m3u8
 hayvan.m3u8
 #EXTINF:-1,Yaban Hayatı
 yaban-hayat.m3u8
-#EXTINF:-1,Muhteşem Yüzyıl
-muhtesem-yuzyil.m3u8
 #EXTINF:-1,Yaprak Dökümü
 yaprak-dokumu.m3u8
 #EXTINF:-1,Kuzey Güney
 kuzey-guney.m3u8
 #EXTINF:-1,Kurtlar Vadisi Pusu
 kurtlar-vadisi-pusu.m3u8
-#EXTINF:-1,Çukur
-cukur.m3u8
 #EXTINF:-1,Emret Komutanım
 emret-komutanim.m3u8
 #EXTINF:-1,Yeşilçam
@@ -35,8 +27,6 @@ aski-memnu.m3u8
 medcezir.m3u8
 #EXTINF:-1,Bizimkiler
 bizimkiler.m3u8
-#EXTINF:-1,Leyla ile Mecnun
-leyla-ile-mecnun.m3u8
 #EXTINF:-1,Yasak Elma
 yasak-elma.m3u8
 #EXTINF:-1,Yeraltı
@@ -49,8 +39,6 @@ seksenler.m3u8
 soz.m3u8
 #EXTINF:-1,Yedi Numara
 yedi-numara.m3u8
-#EXTINF:-1,Altı Üstü İstanbul
-alti-ustu-istanbul.m3u8
 #EXTINF:-1,Avrupa Yakası
 avrupa-yakasi.m3u8
 #EXTINF:-1,Behzat Ç
@@ -75,16 +63,10 @@ adanali.m3u8
 yalan-dunya.m3u8
 #EXTINF:-1,Kardeşlerim
 kardeslerim.m3u8
-#EXTINF:-1,Hudutsuz Sevda
-hudutsuz-sevda.m3u8
 #EXTINF:-1,Mehmed: Fetihler Sultanı
 mehmed-fetihler-sultani.m3u8
-#EXTINF:-1,Sokağın Çocukları
-sokagin-cocuklari.m3u8
 #EXTINF:-1,Aile
 aile.m3u8
-#EXTINF:-1,KRT TV
-krt.m3u8
 #EXTINF:-1,Cennet Mahallesi
 cennet-mahallesi.m3u8
 #EXTINF:-1,Kiralık Aşk
@@ -93,33 +75,15 @@ kiralik-ask.m3u8
 guldur-guldur.m3u8
 #EXTINF:-1,Doktorlar
 doktorlar.m3u8
-#EXTINF:-1,Tolgshow
-tolgshow.m3u8
 #EXTINF:-1,Kızılcık Şerbeti
 kizilcil-serbeti.m3u8
 #EXTINF:-1,Sıfır Bir
 sifirbir.m3u8
-#EXTINF:-1,Kanal D Arşiv
-kanald-arsiv.m3u8
-#EXTINF:-1,Şaban Tv
-sabantv.m3u8
-#EXTINF:-1,Şaban Tv 2
-sabantv2.m3u8
-#EXTINF:-1,Arzu Film
-arzufilm.m3u8
 #EXTINF:-1,Gülşah Film
 gulsahfilm.m3u8
 #EXTINF:-1,Zengin Kız Fakir Oğlan
 zenginkiz.m3u8
-#EXTINF:-1,Nature Time Türkçe
-naturetime.m3u8
 #EXTINF:-1,Nature Time Türkçe 2
 naturetime2.m3u8
-#EXTINF:-1,Hz. Yusuf
-hz-yusuf.m3u8
 #EXTINF:-1,Gönül Dağı
 gonuldagi.m3u8
-#EXTINF:-1,Yarıştayız
-yaristayiz.m3u8
-#EXTINF:-1,Yarıştayız 2
-yaristayiz2.m3u8
