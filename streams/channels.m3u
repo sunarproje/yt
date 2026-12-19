@@ -17,8 +17,6 @@ hayvan.m3u8
 yaban-hayat.m3u8
 #EXTINF:-1,Muhteşem Yüzyıl
 muhtesem-yuzyil.m3u8
-#EXTINF:-1,Yaprak Dökümü
-yaprak-dokumu.m3u8
 #EXTINF:-1,Kuzey Güney
 kuzey-guney.m3u8
 #EXTINF:-1,Kurtlar Vadisi Pusu
@@ -31,6 +29,8 @@ emret-komutanim.m3u8
 yesilcam.m3u8
 #EXTINF:-1,Aşk-ı Memnu
 aski-memnu.m3u8
+#EXTINF:-1,Medcezir
+medcezir.m3u8
 #EXTINF:-1,Bizimkiler
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
@@ -61,8 +61,8 @@ alemin-kirali.m3u8
 cicek-taksi.m3u8
 #EXTINF:-1,Taşacak Bu Deniz
 tasacak-bu-deniz.m3u8
-#EXTINF:-1,Bir Zamanlar Çukurova
-bir-zamanlar-cukurova.m3u8
+#EXTINF:-1,Sakarya Fırat
+sakarya-firat.m3u8
 #EXTINF:-1,Selena
 selena.m3u8
 #EXTINF:-1,Adanalı
@@ -73,8 +73,6 @@ yalan-dunya.m3u8
 kardeslerim.m3u8
 #EXTINF:-1,Hudutsuz Sevda
 hudutsuz-sevda.m3u8
-#EXTINF:-1,Mehmed: Fetihler Sultanı
-mehmed-fetihler-sultani.m3u8
 #EXTINF:-1,Sokağın Çocukları
 sokagin-cocuklari.m3u8
 #EXTINF:-1,Aile
@@ -117,5 +115,3 @@ hz-yusuf.m3u8
 gonuldagi.m3u8
 #EXTINF:-1,Yarıştayız
 yaristayiz.m3u8
-#EXTINF:-1,Yarıştayız 2
-yaristayiz2.m3u8
