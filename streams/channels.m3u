@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1,SZC TV
-szc.m3u8
 #EXTINF:-1,Kanal 5
 kanal5.m3u8
 #EXTINF:-1,CNN Türk
 cnn-turk.m3u8
-#EXTINF:-1,beIN Sports Haber
-beinsports-haber.m3u8
 #EXTINF:-1,Koza Tv
 kozatv.m3u8
 #EXTINF:-1,TGRT Belgesel
