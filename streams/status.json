@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T22:54:21.213Z",
+  "checkedAt": "2026-12-19T00:52:37.165Z",
   "results": [
     {
       "id": "akit",
@@ -11,7 +11,7 @@
       "id": "szc",
       "name": "SZC TV",
       "ok": true,
-      "expiresAt": "2026-12-19T04:47:57.000Z"
+      "expiresAt": "2026-12-19T06:47:56.000Z"
     },
     {
       "id": "ezel",
@@ -22,62 +22,62 @@
     {
       "id": "kanal5",
       "name": "Kanal 5",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:48:02.000Z"
     },
     {
       "id": "cnn-turk",
       "name": "CNN Türk",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:48:07.000Z"
     },
     {
       "id": "beinsports-haber",
       "name": "beIN Sports Haber",
       "ok": true,
-      "expiresAt": "2026-12-19T04:48:31.000Z"
+      "expiresAt": "2026-12-19T06:48:11.000Z"
     },
     {
       "id": "kozatv",
       "name": "Koza Tv",
       "ok": true,
-      "expiresAt": "2026-12-19T04:48:36.000Z"
+      "expiresAt": "2026-12-19T06:48:15.000Z"
     },
     {
       "id": "tgrt-belg",
       "name": "TGRT Belgesel",
       "ok": true,
-      "expiresAt": "2026-12-19T04:48:42.000Z"
+      "expiresAt": "2026-12-19T06:48:21.000Z"
     },
     {
       "id": "hayvan",
       "name": "Hayvanlar Alemi",
       "ok": true,
-      "expiresAt": "2026-12-19T04:48:47.000Z"
+      "expiresAt": "2026-12-19T06:48:25.000Z"
     },
     {
       "id": "yaban-hayat",
       "name": "Yaban Hayatı",
       "ok": true,
-      "expiresAt": "2026-12-19T04:48:52.000Z"
+      "expiresAt": "2026-12-19T06:48:30.000Z"
     },
     {
       "id": "muhtesem-yuzyil",
       "name": "Muhteşem Yüzyıl",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:48:34.000Z"
     },
     {
       "id": "yaprak-dokumu",
       "name": "Yaprak Dökümü",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:17.000Z"
+      "expiresAt": "2026-12-19T06:48:38.000Z"
     },
     {
       "id": "kuzey-guney",
       "name": "Kuzey Güney",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:21.000Z"
+      "expiresAt": "2026-12-19T06:48:41.000Z"
     },
     {
       "id": "kardes-payi",
@@ -89,13 +89,13 @@
       "id": "kurtlar-vadisi-pusu",
       "name": "Kurtlar Vadisi Pusu",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:29.000Z"
+      "expiresAt": "2026-12-19T06:48:47.000Z"
     },
     {
       "id": "cukur",
       "name": "Çukur",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:48:51.000Z"
     },
     {
       "id": "eskiya-dunyaya-hukumdar-olmaz",
@@ -107,85 +107,85 @@
       "id": "emret-komutanim",
       "name": "Emret Komutanım",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:41.000Z"
+      "expiresAt": "2026-12-19T06:48:57.000Z"
     },
     {
       "id": "yesilcam",
       "name": "Yeşilçam",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:45.000Z"
+      "expiresAt": "2026-12-19T06:49:01.000Z"
     },
     {
       "id": "aski-memnu",
       "name": "Aşk-ı Memnu",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:49.000Z"
+      "expiresAt": "2026-12-19T06:49:05.000Z"
     },
     {
       "id": "medcezir",
       "name": "Medcezir",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:53.000Z"
+      "expiresAt": "2026-12-19T06:49:09.000Z"
     },
     {
       "id": "bizimkiler",
       "name": "Bizimkiler",
       "ok": true,
-      "expiresAt": "2026-12-19T04:49:57.000Z"
+      "expiresAt": "2026-12-19T06:49:13.000Z"
     },
     {
       "id": "leyla-ile-mecnun",
       "name": "Leyla ile Mecnun",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:49:17.000Z"
     },
     {
       "id": "yasak-elma",
       "name": "Yasak Elma",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:15.000Z"
+      "expiresAt": "2026-12-19T06:49:20.000Z"
     },
     {
       "id": "yeralti",
       "name": "Yeraltı",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:20.000Z"
+      "expiresAt": "2026-12-19T06:49:25.000Z"
     },
     {
       "id": "sihirli-annem",
       "name": "Sihirli Annem",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:25.000Z"
+      "expiresAt": "2026-12-19T06:49:29.000Z"
     },
     {
       "id": "seksenler",
       "name": "Seksenler",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:29.000Z"
+      "expiresAt": "2026-12-19T06:49:33.000Z"
     },
     {
       "id": "soz",
       "name": "Söz",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:33.000Z"
+      "expiresAt": "2026-12-19T06:49:36.000Z"
     },
     {
       "id": "yedi-numara",
       "name": "Yedi Numara",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:37.000Z"
+      "expiresAt": "2026-12-19T06:49:40.000Z"
     },
     {
       "id": "alti-ustu-istanbul",
       "name": "Altı Üstü İstanbul",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:49:44.000Z"
     },
     {
       "id": "avrupa-yakasi",
       "name": "Avrupa Yakası",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:46.000Z"
+      "expiresAt": "2026-12-19T06:49:47.000Z"
     },
     {
       "id": "ask-yeniden",
@@ -197,19 +197,19 @@
       "id": "behzat-c",
       "name": "Behzat Ç",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:54.000Z"
+      "expiresAt": "2026-12-19T06:49:54.000Z"
     },
     {
       "id": "fatmagulun-sucu-ne",
       "name": "Fatmagül'ün Suçu Ne?",
       "ok": true,
-      "expiresAt": "2026-12-19T04:50:58.000Z"
+      "expiresAt": "2026-12-19T06:49:58.000Z"
     },
     {
       "id": "alemin-kirali",
       "name": "Alemin Kıralı",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:02.000Z"
+      "expiresAt": "2026-12-19T06:50:02.000Z"
     },
     {
       "id": "savasci",
@@ -221,7 +221,7 @@
       "id": "cicek-taksi",
       "name": "Çiçek Taksi",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:08.000Z"
+      "expiresAt": "2026-12-19T06:50:09.000Z"
     },
     {
       "id": "cgh-2",
@@ -233,7 +233,7 @@
       "id": "tasacak-bu-deniz",
       "name": "Taşacak Bu Deniz",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:14.000Z"
+      "expiresAt": "2026-12-19T06:50:15.000Z"
     },
     {
       "id": "turk-mali",
@@ -245,19 +245,19 @@
       "id": "sakarya-firat",
       "name": "Sakarya Fırat",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:20.000Z"
+      "expiresAt": "2026-12-19T06:50:21.000Z"
     },
     {
       "id": "bir-zamanlar-cukurova",
       "name": "Bir Zamanlar Çukurova",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:24.000Z"
+      "expiresAt": "2026-12-19T06:50:25.000Z"
     },
     {
       "id": "selena",
       "name": "Selena",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:28.000Z"
+      "expiresAt": "2026-12-19T06:50:29.000Z"
     },
     {
       "id": "bir-gece-masali",
@@ -275,13 +275,13 @@
       "id": "adanali",
       "name": "Adanalı",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:36.000Z"
+      "expiresAt": "2026-12-19T06:50:37.000Z"
     },
     {
       "id": "yalan-dunya",
       "name": "Yalan Dünya",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:40.000Z"
+      "expiresAt": "2026-12-19T06:50:41.000Z"
     },
     {
       "id": "yargi",
@@ -293,7 +293,7 @@
       "id": "kardeslerim",
       "name": "Kardeşlerim",
       "ok": true,
-      "expiresAt": "2026-12-19T04:51:46.000Z"
+      "expiresAt": "2026-12-19T06:50:47.000Z"
     },
     {
       "id": "inadina-ask",
@@ -322,8 +322,8 @@
     {
       "id": "hudutsuz-sevda",
       "name": "Hudutsuz Sevda",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:01.000Z"
     },
     {
       "id": "sevkat-yerimdar",
@@ -335,115 +335,115 @@
       "id": "mehmed-fetihler-sultani",
       "name": "Mehmed: Fetihler Sultanı",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:08.000Z"
+      "expiresAt": "2026-12-19T06:51:07.000Z"
     },
     {
       "id": "sokagin-cocuklari",
       "name": "Sokağın Çocukları",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:11.000Z"
     },
     {
       "id": "aile",
       "name": "Aile",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:17.000Z"
+      "expiresAt": "2026-12-19T06:51:16.000Z"
     },
     {
       "id": "krt",
       "name": "KRT TV",
-      "ok": false,
-      "reason": "Ses erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:19.000Z"
     },
     {
       "id": "cennet-mahallesi",
       "name": "Cennet Mahallesi",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:25.000Z"
+      "expiresAt": "2026-12-19T06:51:23.000Z"
     },
     {
       "id": "kiralik-ask",
       "name": "Kiralık Aşk",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:30.000Z"
+      "expiresAt": "2026-12-19T06:51:27.000Z"
     },
     {
       "id": "guldur-guldur",
       "name": "Güldür Güldür",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:34.000Z"
+      "expiresAt": "2026-12-19T06:51:31.000Z"
     },
     {
       "id": "doktorlar",
       "name": "Doktorlar",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:38.000Z"
+      "expiresAt": "2026-12-19T06:51:35.000Z"
     },
     {
       "id": "tolgshow",
       "name": "Tolgshow",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:39.000Z"
     },
     {
       "id": "kizilcil-serbeti",
       "name": "Kızılcık Şerbeti",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:47.000Z"
+      "expiresAt": "2026-12-19T06:51:43.000Z"
     },
     {
       "id": "sifirbir",
       "name": "Sıfır Bir",
       "ok": true,
-      "expiresAt": "2026-12-19T04:52:52.000Z"
+      "expiresAt": "2026-12-19T06:51:47.000Z"
     },
     {
       "id": "kanald-arsiv",
       "name": "Kanal D Arşiv",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:51.000Z"
     },
     {
       "id": "sabantv",
       "name": "Şaban Tv",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:55.000Z"
     },
     {
       "id": "sabantv2",
       "name": "Şaban Tv 2",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:51:59.000Z"
     },
     {
       "id": "arzufilm",
       "name": "Arzu Film",
-      "ok": false,
-      "reason": "Ses erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:52:03.000Z"
     },
     {
       "id": "gulsahfilm",
       "name": "Gülşah Film",
       "ok": true,
-      "expiresAt": "2026-12-19T04:53:37.000Z"
+      "expiresAt": "2026-12-19T06:52:06.000Z"
     },
     {
       "id": "zenginkiz",
       "name": "Zengin Kız Fakir Oğlan",
       "ok": true,
-      "expiresAt": "2026-12-19T04:53:41.000Z"
+      "expiresAt": "2026-12-19T06:52:10.000Z"
     },
     {
       "id": "naturetime",
       "name": "Nature Time Türkçe",
-      "ok": false,
-      "reason": "Ses erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:52:14.000Z"
     },
     {
       "id": "naturetime2",
       "name": "Nature Time Türkçe 2",
       "ok": true,
-      "expiresAt": "2026-12-19T04:53:52.000Z"
+      "expiresAt": "2026-12-19T06:52:17.000Z"
     },
     {
       "id": "1kadin1erkek",
@@ -454,26 +454,26 @@
     {
       "id": "hz-yusuf",
       "name": "Hz. Yusuf",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:52:24.000Z"
     },
     {
       "id": "gonuldagi",
       "name": "Gönül Dağı",
       "ok": true,
-      "expiresAt": "2026-12-19T04:54:06.000Z"
+      "expiresAt": "2026-12-19T06:52:28.000Z"
     },
     {
       "id": "yaristayiz",
       "name": "Yarıştayız",
-      "ok": false,
-      "reason": "Görüntü erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:52:31.000Z"
     },
     {
       "id": "yaristayiz2",
       "name": "Yarıştayız 2",
-      "ok": false,
-      "reason": "Ses erişim kontrolü: fetch failed"
+      "ok": true,
+      "expiresAt": "2026-12-19T06:52:35.000Z"
     }
   ]
 }
