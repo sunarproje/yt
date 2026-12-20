@@ -99,6 +99,8 @@ tolgshow.m3u8
 kizilcil-serbeti.m3u8
 #EXTINF:-1,Sıfır Bir
 sifirbir.m3u8
+#EXTINF:-1,Kanal D Arşiv
+kanald-arsiv.m3u8
 #EXTINF:-1,Şaban Tv
 sabantv.m3u8
 #EXTINF:-1,Şaban Tv 2
