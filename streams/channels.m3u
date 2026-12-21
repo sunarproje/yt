@@ -3,6 +3,8 @@
 szc.m3u8
 #EXTINF:-1,Kanal 5
 kanal5.m3u8
+#EXTINF:-1,CNN Türk
+cnn-turk.m3u8
 #EXTINF:-1,beIN Sports Haber
 beinsports-haber.m3u8
 #EXTINF:-1,Koza Tv
@@ -29,8 +31,6 @@ emret-komutanim.m3u8
 yesilcam.m3u8
 #EXTINF:-1,Aşk-ı Memnu
 aski-memnu.m3u8
-#EXTINF:-1,Medcezir
-medcezir.m3u8
 #EXTINF:-1,Bizimkiler
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
@@ -87,6 +87,8 @@ krt.m3u8
 cennet-mahallesi.m3u8
 #EXTINF:-1,Kiralık Aşk
 kiralik-ask.m3u8
+#EXTINF:-1,Güldür Güldür
+guldur-guldur.m3u8
 #EXTINF:-1,Doktorlar
 doktorlar.m3u8
 #EXTINF:-1,Tolgshow
