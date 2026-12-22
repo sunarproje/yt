@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1,SZC TV
 szc.m3u8
-#EXTINF:-1,CNN Türk
-cnn-turk.m3u8
 #EXTINF:-1,beIN Sports Haber
 beinsports-haber.m3u8
 #EXTINF:-1,Koza Tv
@@ -35,6 +33,8 @@ medcezir.m3u8
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
 leyla-ile-mecnun.m3u8
+#EXTINF:-1,Yasak Elma
+yasak-elma.m3u8
 #EXTINF:-1,Yeraltı
 yeralti.m3u8
 #EXTINF:-1,Sihirli Annem
