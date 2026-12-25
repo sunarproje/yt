@@ -21,8 +21,6 @@ yaprak-dokumu.m3u8
 kuzey-guney.m3u8
 #EXTINF:-1,Kurtlar Vadisi Pusu
 kurtlar-vadisi-pusu.m3u8
-#EXTINF:-1,Çukur
-cukur.m3u8
 #EXTINF:-1,Emret Komutanım
 emret-komutanim.m3u8
 #EXTINF:-1,Yeşilçam
@@ -93,8 +91,6 @@ kizilcil-serbeti.m3u8
 sifirbir.m3u8
 #EXTINF:-1,Kanal D Arşiv
 kanald-arsiv.m3u8
-#EXTINF:-1,Şaban Tv
-sabantv.m3u8
 #EXTINF:-1,Şaban Tv 2
 sabantv2.m3u8
 #EXTINF:-1,Arzu Film
