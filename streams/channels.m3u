@@ -55,6 +55,8 @@ avrupa-yakasi.m3u8
 behzat-c.m3u8
 #EXTINF:-1,Fatmagül'ün Suçu Ne?
 fatmagulun-sucu-ne.m3u8
+#EXTINF:-1,Alemin Kıralı
+alemin-kirali.m3u8
 #EXTINF:-1,Çiçek Taksi
 cicek-taksi.m3u8
 #EXTINF:-1,ÇGH 2
@@ -121,3 +123,5 @@ hz-yusuf.m3u8
 gonuldagi.m3u8
 #EXTINF:-1,Yarıştayız
 yaristayiz.m3u8
+#EXTINF:-1,Yarıştayız 2
+yaristayiz2.m3u8
