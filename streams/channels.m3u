@@ -1,10 +1,16 @@
 #EXTM3U
+#EXTINF:-1,Akit TV
+akit.m3u8
 #EXTINF:-1,SZC TV
 szc.m3u8
+#EXTINF:-1,Kanal 5
+kanal5.m3u8
 #EXTINF:-1,CNN Türk
 cnn-turk.m3u8
 #EXTINF:-1,beIN Sports Haber
 beinsports-haber.m3u8
+#EXTINF:-1,Koza Tv
+kozatv.m3u8
 #EXTINF:-1,TGRT Belgesel
 tgrt-belg.m3u8
 #EXTINF:-1,Hayvanlar Alemi
@@ -31,6 +37,8 @@ medcezir.m3u8
 bizimkiler.m3u8
 #EXTINF:-1,Leyla ile Mecnun
 leyla-ile-mecnun.m3u8
+#EXTINF:-1,Yasak Elma
+yasak-elma.m3u8
 #EXTINF:-1,Sihirli Annem
 sihirli-annem.m3u8
 #EXTINF:-1,Seksenler
@@ -47,8 +55,6 @@ avrupa-yakasi.m3u8
 behzat-c.m3u8
 #EXTINF:-1,Fatmagül'ün Suçu Ne?
 fatmagulun-sucu-ne.m3u8
-#EXTINF:-1,Alemin Kıralı
-alemin-kirali.m3u8
 #EXTINF:-1,Çiçek Taksi
 cicek-taksi.m3u8
 #EXTINF:-1,ÇGH 2
@@ -67,6 +73,10 @@ adanali.m3u8
 yalan-dunya.m3u8
 #EXTINF:-1,Kardeşlerim
 kardeslerim.m3u8
+#EXTINF:-1,Çocuklar Duymasın
+cocuklar-duymasin.m3u8
+#EXTINF:-1,Hudutsuz Sevda
+hudutsuz-sevda.m3u8
 #EXTINF:-1,Mehmed: Fetihler Sultanı
 mehmed-fetihler-sultani.m3u8
 #EXTINF:-1,Sokağın Çocukları
