@@ -27,6 +27,8 @@ kurtlar-vadisi-pusu.m3u8
 emret-komutanim.m3u8
 #EXTINF:-1,Yeşilçam
 yesilcam.m3u8
+#EXTINF:-1,Aşk-ı Memnu
+aski-memnu.m3u8
 #EXTINF:-1,Medcezir
 medcezir.m3u8
 #EXTINF:-1,Bizimkiler
@@ -57,6 +59,8 @@ cicek-taksi.m3u8
 cgh-2.m3u8
 #EXTINF:-1,Taşacak Bu Deniz
 tasacak-bu-deniz.m3u8
+#EXTINF:-1,Sakarya Fırat
+sakarya-firat.m3u8
 #EXTINF:-1,Bir Zamanlar Çukurova
 bir-zamanlar-cukurova.m3u8
 #EXTINF:-1,Selena
