@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1,Akit TV
-akit.m3u8
 #EXTINF:-1,SZC TV
 szc.m3u8
 #EXTINF:-1,CNN Türk
@@ -73,12 +71,16 @@ yalan-dunya.m3u8
 kardeslerim.m3u8
 #EXTINF:-1,Çocuklar Duymasın
 cocuklar-duymasin.m3u8
+#EXTINF:-1,Hudutsuz Sevda
+hudutsuz-sevda.m3u8
 #EXTINF:-1,Mehmed: Fetihler Sultanı
 mehmed-fetihler-sultani.m3u8
 #EXTINF:-1,Sokağın Çocukları
 sokagin-cocuklari.m3u8
 #EXTINF:-1,Aile
 aile.m3u8
+#EXTINF:-1,KRT TV
+krt.m3u8
 #EXTINF:-1,Cennet Mahallesi
 cennet-mahallesi.m3u8
 #EXTINF:-1,Kiralık Aşk
@@ -87,8 +89,6 @@ kiralik-ask.m3u8
 guldur-guldur.m3u8
 #EXTINF:-1,Doktorlar
 doktorlar.m3u8
-#EXTINF:-1,Tolgshow
-tolgshow.m3u8
 #EXTINF:-1,Kızılcık Şerbeti
 kizilcil-serbeti.m3u8
 #EXTINF:-1,Sıfır Bir
